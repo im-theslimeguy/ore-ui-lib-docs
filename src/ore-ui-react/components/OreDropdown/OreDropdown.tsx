@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { OreMenuButton, OreMenuGroup } from "../OreMenuButton/OreMenuButton";
 import { OrePopup, OrePopupHeader } from "../OrePopup/OrePopup";
+import { IconChevronDown } from "../../icons";
 
 export interface OreDropdownOption {
 	value: string;
@@ -29,14 +30,6 @@ export interface OreDropdownProps
 	size?: OreDropdownSize;
 	fullWidth?: boolean;
 	forceState?: OreDropdownState;
-}
-
-function PixelChevronDown() {
-	return (
-		<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path d="M2 3H4V5H5V7H7V5H8V3H10V5H8V7H7V9H5V7H4V5H2V3Z" fill="currentColor" />
-		</svg>
-	);
 }
 
 export const OreDropdown = React.forwardRef<HTMLButtonElement, OreDropdownProps>(
@@ -97,7 +90,7 @@ export const OreDropdown = React.forwardRef<HTMLButtonElement, OreDropdownProps>
 									{selected ? selected.label : placeholder}
 								</span>
 								<span className="ore-dropdown__icon" aria-hidden="true">
-									<PixelChevronDown />
+									<IconChevronDown />
 								</span>
 							</span>
 						</span>

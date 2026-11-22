@@ -1,23 +1,8 @@
 import React from "react";
 import { OreButton } from "../OreButton/OreButton";
+import { IconChevronLeft, IconChevronRight } from "../../icons";
 
 export type OrePaginationSize = "sm" | "md" | "lg";
-
-function PixelChevronLeft() {
-	return (
-		<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path d="M7 2H9V4H7V2ZM5 4H7V5H5V4ZM3 5H5V7H3V5ZM5 7H7V8H5V7ZM7 8H9V10H7V8Z" fill="currentColor" />
-		</svg>
-	);
-}
-
-function PixelChevronRight() {
-	return (
-		<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path d="M3 2H5V4H3V2ZM5 4H7V5H5V4ZM7 5H9V7H7V5ZM5 7H7V8H5V7ZM3 8H5V10H3V8Z" fill="currentColor" />
-		</svg>
-	);
-}
 
 export interface OrePaginationItemProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 	page: React.ReactNode;
@@ -134,7 +119,7 @@ export function OrePagination({
 				<OreButton
 					color="general"
 					size={size}
-					icon={<PixelChevronLeft />}
+					icon={<IconChevronLeft />}
 					subtlyDisabled={!canPrev}
 					aria-label="Previous page"
 					className="ore-pagination__nav-btn"
@@ -150,7 +135,7 @@ export function OrePagination({
 				<OreButton
 					color="general"
 					size={size}
-					icon={<PixelChevronRight />}
+					icon={<IconChevronRight />}
 					subtlyDisabled={!canNext}
 					aria-label="Next page"
 					className="ore-pagination__nav-btn"

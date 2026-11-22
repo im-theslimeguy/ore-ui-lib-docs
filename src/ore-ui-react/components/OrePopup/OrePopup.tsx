@@ -1,18 +1,8 @@
 import React, { useEffect } from "react";
 import { OreSeamlessButton } from "../OreSeamlessButton/OreSeamlessButton";
+import { IconClose } from "../../icons";
 
 export type OrePopupSize = "sm" | "md" | "lg";
-
-function PixelCloseIcon() {
-	return (
-		<svg viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path
-				d="M1 1H3V3H4V4H6V3H7V1H9V3H7V4H6V6H7V7H9V9H7V7H6V6H4V7H3V9H1V7H3V6H4V4H3V3H1V1Z"
-				fill="currentColor"
-			/>
-		</svg>
-	);
-}
 
 export interface OrePopupHeaderProps {
 	title: React.ReactNode;
@@ -47,7 +37,7 @@ export function OrePopupHeader({
 							<OreSeamlessButton
 								theme="dark"
 								size={size}
-								icon={<PixelCloseIcon />}
+								icon={<IconClose />}
 								aria-label={closeLabel}
 								onClick={onClose}
 							/>

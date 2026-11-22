@@ -6,6 +6,7 @@ import {
 	type OreButtonSize,
 	type OreButtonState,
 } from "../ore-ui-react";
+import { IconButton } from "../ore-ui-react/icons";
 
 const COLORS: Array<{ id: OreButtonColor; label: string }> = [
 	{ id: "colored", label: "Colored" },
@@ -27,14 +28,7 @@ const STATES: Array<{ id: OreButtonState; label: string }> = [
 ];
 
 export function PixelPlayIcon() {
-	return (
-		<svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path
-				d="M4 2H6V4H8V6H10V7H12V9H10V10H8V12H6V14H4V2ZM6 5V11H8V9H10V7H8V5H6Z"
-				fill="currentColor"
-			/>
-		</svg>
-	);
+	return <IconButton />;
 }
 
 export function ActionBarPreview() {

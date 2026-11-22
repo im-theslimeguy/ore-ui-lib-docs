@@ -6,25 +6,7 @@ import {
 	OreTabBar,
 	OreTabBarButton,
 } from "../ore-ui-react";
-
-function PixelChevronLeft() {
-	return (
-		<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path d="M7 2H9V4H7V2ZM5 4H7V5H5V4ZM3 5H5V7H3V5ZM5 7H7V8H5V7ZM7 8H9V10H7V8Z" fill="currentColor" />
-		</svg>
-	);
-}
-
-function PixelGearIcon() {
-	return (
-		<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path
-				d="M5 1H7V3H8V2H10V4H9V5H11V7H9V8H10V10H8V9H7V11H5V9H4V10H2V8H3V7H1V5H3V4H2V2H4V3H5V1ZM5 5V7H7V5H5Z"
-				fill="currentColor"
-			/>
-		</svg>
-	);
-}
+import { IconChevronLeft, IconSettings } from "../ore-ui-react/icons";
 
 export function DropdownShowcase() {
 	const [difficulty, setDifficulty] = useState("normal");
@@ -64,16 +46,16 @@ export function TabBarShowcase() {
 			<OreTabBar title="PLAY" />
 			<OreTabBar
 				title="SETTINGS"
-				leading={<OreTabBarButton icon={<PixelChevronLeft />} aria-label="Back" />}
+				leading={<OreTabBarButton icon={<IconChevronLeft />} aria-label="Back" />}
 			/>
 			<OreTabBar
 				title="MARKETPLACE"
-				leading={<OreTabBarButton icon={<PixelChevronLeft />} aria-label="Back" />}
-				trailing={<OreTabBarButton icon={<PixelGearIcon />} aria-label="Options" />}
+				leading={<OreTabBarButton icon={<IconChevronLeft />} aria-label="Back" />}
+				trailing={<OreTabBarButton icon={<IconSettings />} aria-label="Options" />}
 			/>
 			<OreTabBar
 				title="WORLDS"
-				leading={<OreTabBarButton icon={<PixelChevronLeft />}>Back</OreTabBarButton>}
+				leading={<OreTabBarButton icon={<IconChevronLeft />}>Back</OreTabBarButton>}
 				trailing={<OreTabBarButton>Edit</OreTabBarButton>}
 			/>
 		</div>
@@ -84,21 +66,21 @@ export function TabBarButtonShowcase() {
 	return (
 		<div className="my-6 flex flex-wrap items-center gap-4 p-5 bg-[#1e1e1f] border border-[#3a3a3a]">
 			<div className="h-[54px] flex">
-				<OreTabBarButton icon={<PixelChevronLeft />} aria-label="Back" />
+				<OreTabBarButton icon={<IconChevronLeft />} aria-label="Back" />
 			</div>
 			<div className="h-[54px] flex">
-				<OreTabBarButton icon={<PixelGearIcon />}>Settings</OreTabBarButton>
+				<OreTabBarButton icon={<IconSettings />}>Settings</OreTabBarButton>
 			</div>
 			<div className="h-[54px] flex">
 				<OreTabBarButton>Label</OreTabBarButton>
 			</div>
 			<div className="h-[54px] flex">
-				<OreTabBarButton forceState="hover" icon={<PixelGearIcon />}>
+				<OreTabBarButton forceState="hover" icon={<IconSettings />}>
 					Hovered
 				</OreTabBarButton>
 			</div>
 			<div className="h-[54px] flex">
-				<OreTabBarButton forceState="focus" icon={<PixelChevronLeft />} aria-label="Focused" />
+				<OreTabBarButton forceState="focus" icon={<IconChevronLeft />} aria-label="Focused" />
 			</div>
 		</div>
 	);

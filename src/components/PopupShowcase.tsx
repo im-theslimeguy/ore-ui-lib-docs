@@ -9,43 +9,25 @@ import {
 	OrePopupHeader,
 	OreSeamlessButton,
 } from "../ore-ui-react";
-
-function PixelChevronLeft() {
-	return (
-		<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path d="M7 2H9V4H7V2ZM5 4H7V5H5V4ZM3 5H5V7H3V5ZM5 7H7V8H5V7ZM7 8H9V10H7V8Z" fill="currentColor" />
-		</svg>
-	);
-}
-
-function PixelWarnIcon() {
-	return (
-		<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path
-				d="M5 1H7V3H8V5H9V7H10V9H11V11H1V9H2V7H3V5H4V3H5V1ZM5 4V7H7V4H5ZM5 8V10H7V8H5Z"
-				fill="currentColor"
-			/>
-		</svg>
-	);
-}
+import { IconSeamless } from "../ore-ui-react/icons";
 
 export function SeamlessButtonShowcase() {
 	return (
 		<div className="my-6 flex flex-col gap-5">
 			<div className="p-5 bg-[#d0d1d5] border border-[#1e1e1f] flex flex-wrap items-center gap-4">
 				<span className="text-xs font-sans text-[#1e1e20] w-full">Light Theme</span>
-				<OreSeamlessButton theme="light" icon={<PixelWarnIcon />}>
+				<OreSeamlessButton theme="light" icon={<IconSeamless />}>
 					Label
 				</OreSeamlessButton>
-				<OreSeamlessButton theme="light" icon={<PixelChevronLeft />} aria-label="Back" />
+				<OreSeamlessButton theme="light" icon={<IconSeamless />} aria-label="Back" />
 				<OreSeamlessButton theme="light">Label</OreSeamlessButton>
 			</div>
 			<div className="p-5 bg-[#1e1e1f] border border-[#3a3a3a] flex flex-wrap items-center gap-4">
 				<span className="text-xs font-sans text-[#a3a3a3] w-full">Dark Theme</span>
-				<OreSeamlessButton theme="dark" icon={<PixelWarnIcon />}>
+				<OreSeamlessButton theme="dark" icon={<IconSeamless />}>
 					Label
 				</OreSeamlessButton>
-				<OreSeamlessButton theme="dark" icon={<PixelChevronLeft />} aria-label="Back" />
+				<OreSeamlessButton theme="dark" icon={<IconSeamless />} aria-label="Back" />
 				<OreSeamlessButton theme="dark">Label</OreSeamlessButton>
 			</div>
 		</div>
@@ -65,7 +47,7 @@ export function MenuButtonShowcase() {
 					<OreMenuButton onClick={() => setSelected("Try selecting this")}>
 						Try selecting this
 					</OreMenuButton>
-					<OreMenuButton icon={<PixelWarnIcon />} onClick={() => setSelected("With Icon")}>
+					<OreMenuButton icon={<IconSeamless />} onClick={() => setSelected("With Icon")}>
 						With Icon
 					</OreMenuButton>
 					<OreMenuButton forceState="hover" onClick={() => setSelected("Hovered Preview")}>
@@ -139,7 +121,7 @@ export function PopupShowcase() {
 					<OrePopupHeader title="Menu Popup" badge={3} onClose={() => {}} />
 					<div className="ore-popup-menu">
 						<OreMenuButton>Try selecting this</OreMenuButton>
-						<OreMenuButton icon={<PixelWarnIcon />}>Maybe this?</OreMenuButton>
+						<OreMenuButton icon={<IconSeamless />}>Maybe this?</OreMenuButton>
 						<OreMenuButton>Or this!</OreMenuButton>
 					</div>
 					<OrePopupActions orientation="horizontal">

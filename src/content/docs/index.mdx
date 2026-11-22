@@ -1,11 +1,11 @@
 ---
 title: Ore UI Library
-description: Immediate-mode Java component library implementing Minecraft Bedrock's Ore UI system for Fabric and NeoForge mods.
+description: Immediate-mode Java component library implementing Minecraft Bedrock's Ore UI system for Fabric, NeoForge, and Forge mods.
 ---
 
 import { ButtonContentMatrix } from "../../components/ButtonShowcase";
 
-**Ore UI Library** (`ore-ui-lib`) is a client-side Java implementation of the **Minecraft Bedrock Ore UI** design system for Minecraft Java Edition (**Fabric** and **NeoForge**). Every component is built to match the Ore UI specification in game pixels, using layered bevels, damped spring physics, and dynamic GPU-rasterized typography.
+**Ore UI Library** (`ore-ui-lib`) is a client-side Java implementation of the **Minecraft Bedrock Ore UI** design system for Minecraft Java Edition (**Fabric**, **NeoForge**, and **Forge**). Every component is built to match the Ore UI specification in game pixels, using layered bevels, damped spring physics, and dynamic GPU-rasterized typography.
 
 - **Library Mod Only**: Installing `ore-ui-lib` on its own changes nothing in vanilla Minecraft — it provides UI primitives, widgets, and base screens (`OreScreen`, `OrePanelScreen`, `OreUi`) for mod developers.
 - **Per-Component Docs**: Each component page includes a live interactive preview of the Ore UI design, design rules, full Java method signatures, parameter tables, and copy-pasteable Java examples.
@@ -29,6 +29,32 @@ Start with [Installation](/install/) or [Quick Start](/first-screen/).
 
 ## Supported Platforms
 
-- **Minecraft**: `26.3` (Java `25`)
-- **Mod Loaders**: Fabric (`>=0.19.3`) & NeoForge (`26.3+`)
-- **Environment**: Client-side only (`se.miljo.beef.oreui.*`)
+Client-side only (`se.miljo.beef.oreui.*`). Fabric and NeoForge cover the same Minecraft versions. Forge is a shorter list. Fabric requires Fabric API. 1.21.x uses Java 21. 26.x uses Java 25. Fabric Loader is `>=0.19.3`.
+
+### Fabric and NeoForge
+
+| Jar | Minecraft |
+| --- | --- |
+| `ore-ui-lib-fabric-1.21-1.21.3` / `ore-ui-lib-neoforge-1.21-1.21.3` | 1.21 – 1.21.3 |
+| `…-1.21.4` | 1.21.4 |
+| `…-1.21.5-1.21.8` | 1.21.5 – 1.21.8 |
+| `…-1.21.9-1.21.10` | 1.21.9 – 1.21.10 |
+| `…-1.21.11` | 1.21.11 |
+| `…-26.1` | 26.1.x |
+| `…-26.2` | 26.2.x |
+| `…-26.3` | 26.3.x |
+
+### Forge
+
+| Jar | Minecraft |
+| --- | --- |
+| `ore-ui-lib-forge-1.21-1.21.3` | 1.21 – 1.21.3 |
+| `ore-ui-lib-forge-1.21.4` | 1.21.4 |
+| `ore-ui-lib-forge-1.21.8` | 1.21.8 |
+| `ore-ui-lib-forge-1.21.10` | 1.21.10 |
+| `ore-ui-lib-forge-1.21.11` | 1.21.11 |
+| `ore-ui-lib-forge-26.1` | 26.1.x |
+| `ore-ui-lib-forge-26.2` | 26.2.x |
+| `ore-ui-lib-forge-26.3` | 26.3.x |
+
+Forge does not include 1.21.5, 1.21.6, 1.21.7, or 1.21.9. Depend on the Forge `-all` jar.

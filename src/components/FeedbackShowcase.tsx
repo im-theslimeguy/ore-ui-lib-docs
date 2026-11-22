@@ -8,6 +8,7 @@ import {
 	type OreProgressBarColor,
 	type OreProgressBarTone,
 } from "../ore-ui-react";
+import { IconInfo } from "../ore-ui-react/icons";
 
 const PB_COLORS: OreProgressBarColor[] = [
 	"blue",
@@ -21,17 +22,6 @@ const PB_COLORS: OreProgressBarColor[] = [
 	"gray",
 	"dark-gray",
 ];
-
-function PixelInfoIcon() {
-	return (
-		<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-			<path
-				d="M5 1H7V3H5V1ZM5 5H7V11H5V5ZM1 1H11V11H1V1ZM2 2V10H10V2H2Z"
-				fill="currentColor"
-			/>
-		</svg>
-	);
-}
 
 export function ProgressBarShowcase() {
 	const [value, setValue] = useState(58);
@@ -85,17 +75,17 @@ export function BannerShowcase() {
 	return (
 		<div className="my-6 flex flex-col gap-4 p-5 bg-[#1e1e1f] border border-[#3a3a3a]">
 			<OreBanner
-				leadingIcon={<PixelInfoIcon />}
+				leadingIcon={<IconInfo />}
 				title="New Resource Pack Available"
 				description="Download the latest Ore UI texture pack from Marketplace."
 			/>
 			<OreBanner
-				leadingIcon={<PixelInfoIcon />}
-				trailingIcon={<PixelInfoIcon />}
+				leadingIcon={<IconInfo />}
+				trailingIcon={<IconInfo />}
 				title="Your text goes here..."
 			/>
 			<OreBanner
-				trailingIcon={<PixelInfoIcon />}
+				trailingIcon={<IconInfo />}
 				title="Descriptive Banner Without Leading Icon"
 				description="Your descriptive text goes here..."
 			/>
@@ -127,13 +117,13 @@ export function TagShowcase() {
 				))}
 			</div>
 			<div className="flex flex-wrap gap-2">
-				<OreTag color="green" leadingIcon={<PixelInfoIcon />}>
+				<OreTag color="green" leadingIcon={<IconInfo />}>
 					Leading Icon
 				</OreTag>
-				<OreTag color="blue" trailingIcon={<PixelInfoIcon />}>
+				<OreTag color="blue" trailingIcon={<IconInfo />}>
 					Trailing Icon
 				</OreTag>
-				<OreTag color="purple" leadingIcon={<PixelInfoIcon />} trailingIcon={<PixelInfoIcon />}>
+				<OreTag color="purple" leadingIcon={<IconInfo />} trailingIcon={<IconInfo />}>
 					Both Icons
 				</OreTag>
 			</div>
