@@ -3,7 +3,7 @@ title: Installation
 description: Add Ore UI Library to a Fabric, NeoForge, or Forge Gradle project and understand the runtime font asset pipeline.
 ---
 
-`ore-ui-lib` is a client-side library. Pick the jar that matches the loader and the Minecraft version you compile against. Fabric and NeoForge use the same ranges. Forge skips 1.21.5, 1.21.6, 1.21.7, and 1.21.9. Fabric also depends on Fabric API. 1.21.x needs Java 21. 26.x needs Java 25.
+`ore-ui-lib` is a client-side library. Pick the jar that matches the loader and the Minecraft version you compile against. Fabric and NeoForge use the same ranges. Forge skips 1.21.5, 1.21.6, 1.21.7, and 1.21.9. Fabric also depends on Fabric API. 1.21.x needs Java 21. 26.x needs Java 25. Fabric Loader is `>=0.19.3` through 26.2, and `>=0.20.1` on 26.3 and 26.4.
 
 ### Fabric and NeoForge
 
@@ -17,6 +17,7 @@ description: Add Ore UI Library to a Fabric, NeoForge, or Forge Gradle project a
 | `…-26.1` | 26.1.x |
 | `…-26.2` | 26.2.x |
 | `…-26.3` | 26.3.x |
+| `…-26.4` | 26.4.x |
 
 ### Forge
 
@@ -30,8 +31,9 @@ description: Add Ore UI Library to a Fabric, NeoForge, or Forge Gradle project a
 | `ore-ui-lib-forge-26.1` | 26.1.x |
 | `ore-ui-lib-forge-26.2` | 26.2.x |
 | `ore-ui-lib-forge-26.3` | 26.3.x |
+| `ore-ui-lib-forge-26.4` | 26.4.x |
 
-The Forge file to put on the compile classpath is the `-all` jar. Fabric Loader is `>=0.19.3`.
+The Forge file to put on the compile classpath is the `-all` jar.
 
 ## Gradle Dependency
 
@@ -83,16 +85,16 @@ repositories {
 
 dependencies {
     // The Forge library jar is the -all file (it contains Brotli).
-    implementation name: 'ore-ui-lib-forge-26.3-all'
+    implementation name: 'ore-ui-lib-forge-26.4-all'
 
     // Optional: bundle inside your mod jar (JarJar)
-    // jarJar name: 'ore-ui-lib-forge-26.3-all'
+    // jarJar name: 'ore-ui-lib-forge-26.4-all'
 }
 ```
 
 ## Mod Metadata
 
-If you do not bundle the library inside your jar, declare `ore-ui-lib` (Fabric) or `ore_ui_lib` (NeoForge and Forge) as a client-side dependency. The snippet below is the 26.3 Fabric range. Swap `minecraft` and `java` for the jar you actually depend on.
+If you do not bundle the library inside your jar, declare `ore-ui-lib` (Fabric) or `ore_ui_lib` (NeoForge and Forge) as a client-side dependency. The snippet below is the 26.4 Fabric range. Swap `minecraft` and `java` for the jar you actually depend on.
 
 ### `fabric.mod.json`
 
@@ -104,10 +106,10 @@ If you do not bundle the library inside your jar, declare `ore-ui-lib` (Fabric) 
   "name": "My Mod",
   "environment": "client",
   "depends": {
-    "fabricloader": ">=0.19.3",
-    "minecraft": ">=26.3 <26.4",
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.4 <26.5",
     "java": ">=25",
-    "fabric-api": "*"
+    "fabric-api": "*",
     "ore-ui-lib": ">=1.0.0"
   }
 }
